@@ -175,15 +175,13 @@ The project demonstrates practical experience in:
 | Dashboard              |   ✅ Completed  |
 | User Management        |   ✅ Completed  |
 | Roles & Permissions    |   ✅ Completed  |
-| Branch Management      | 🚧 In Progress |
-| Employee Management    | 🚧 In Progress |
-| Attendance             | 🚧 In Progress |
-| Payroll                | 🚧 In Progress |
-| Inventory Management   | 🚧 In Progress |
-| Supplier Management    | 🚧 In Progress |
-| Purchase Management    | 🚧 In Progress |
-| Customer Management    | 🚧 In Progress |
-| Reservation Management | 🚧 In Progress |
+| Branch Management      |   ✅ Completed  |
+| Employee Management    |   ✅ Completed  |
+| Inventory Management   |   ✅ Completed  |
+| Supplier Management    |   ✅ Completed  |
+| Purchase Management    |   ✅ Completed  |
+| Customer Management    |   ✅ Completed  |
+| Reservation Management |    ⏳ Planned   |
 | POS System             |    ⏳ Planned   |
 | Kitchen Management     |    ⏳ Planned   |
 | Reports & Analytics    |    ⏳ Planned   |
